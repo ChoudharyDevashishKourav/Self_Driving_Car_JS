@@ -1,0 +1,123 @@
+Below is the complete **CHAPTER 6: HARDWARE / SOFTWARE PLATFORM ENVIRONMENT**, written in full academic format with proper numbering (6.1, 6.2, etc.), highlighting important terms and matching your project context.
+
+---
+
+# \*\*CHAPTER 6
+
+HARDWARE / SOFTWARE PLATFORM ENVIRONMENT\*\*
+
+---
+
+## **6.1 Introduction**
+
+This chapter describes the **hardware** and **software environment** required to develop and execute the _Self-Driving Car Simulator_ built using **HTML**, **CSS**, and **JavaScript**, without relying on any external libraries or frameworks. Since the simulator runs entirely inside a **web browser**, its performance and accuracy depend heavily on both system capabilities and browser optimization.
+
+---
+
+## **6.2 Hardware Requirements**
+
+### **6.2.1 Minimum Hardware Requirements**
+
+To ensure that the simulation runs without significant lag, the following minimum specifications are recommended:
+
+- **Processor:** Intel **Core i3 (8th Gen)** or equivalent
+- **RAM:** **4 GB**
+- **Storage:** Minimum **200 MB** free space
+- **Display:** **720p** resolution monitor
+- **Graphics:** Integrated graphics capable of handling canvas-based animation
+- **Input Devices:** Standard keyboard and mouse
+
+These specifications allow the simulator to load and run at basic speeds, but performance may degrade when rendering multiple cars (800 AI cars across sessions) or performing heavy neural network computations.
+
+---
+
+### **6.2.2 Recommended Hardware Requirements (Optimal Performance)**
+
+For smooth operation, faster rendering, stable FPS, and consistent neural network evaluation, the following configuration is recommended:
+
+- **Processor:** Intel **Core i5 (9th Gen)** or above / AMD Ryzen **5 3600** or above
+- **RAM:** **8 GB** or more
+- **GPU:** Any modern **integrated or entry-level dedicated GPU**, supporting HTML5 Canvas acceleration
+- **Display:** **1080p** Full HD monitor
+- **Storage:** SSD for faster loading and file access
+- **Cooling:** Proper system cooling to avoid CPU throttling during long simulation sessions
+
+A CPU above **Intel i5 9th Gen** significantly improves mutation cycle execution and multi-car simulation performance, especially when running 800+ cars per generation.
+
+---
+
+## **6.3 Software Requirements**
+
+### **6.3.1 Operating System**
+
+The simulator is platform-independent and can run on any OS supporting modern browsers. Recommended options include:
+
+- **Windows 10 / 11**
+- **Linux distributions** (Ubuntu, Pop!\_OS, Fedora)
+- **macOS Big Sur or later**
+
+---
+
+### **6.3.2 Web Browser Requirements**
+
+The project relies heavily on **HTML5 Canvas**, **requestAnimationFrame**, **ES6 JavaScript**, and CPU-based computations.
+Recommended browsers:
+
+- **Google Chrome (v100 or above)**
+- **Mozilla Firefox (v100 or above)**
+- **Microsoft Edge (Chromium-based)**
+- **Brave Browser**
+
+Browser settings:
+
+- Enable **hardware acceleration**
+- Disable unnecessary extensions during simulation
+- Keep developer console open for debug logs (optional)
+
+---
+
+### **6.3.3 Development Tools**
+
+The following tools were used during the development of the simulator:
+
+- **VS Code** – primary code editor
+- **Live Server extension** for real-time preview
+- **Browser Developer Tools** for performance analysis
+- **Git** (optional) for version control
+- **Node.js** (optional—not required for runtime) for local hosting/testing
+
+---
+
+## **6.4 Software Dependencies**
+
+The project is **pure HTML/CSS/JS** with **no external libraries**, but internally uses:
+
+- **HTML5 Canvas API** – for rendering road, cars, sensors
+- **Vanilla JavaScript ES6** – logic, neural network, mutation, traffic simulation
+- **CSS3** – UI styling
+- **LocalStorage API** – saving the _best car_ configuration (weights & biases)
+
+No frameworks such as React, TensorFlow.js, or Three.js were used to preserve simplicity and academic purity.
+
+---
+
+## **6.5 Execution Environment**
+
+The project runs in the browser and requires:
+
+- A **local server** or direct HTML file execution
+- Sufficient CPU for handling the neural network evaluation loop
+- Stable environment to support long-running sessions (8+ generations)
+- Functioning **LocalStorage** to preserve the best performing model
+
+For best results, the simulation should be run on a system meeting recommended specifications.
+
+---
+
+## **6.6 Summary**
+
+This chapter outlined the hardware and software environment required for developing and executing the self-driving car simulator. The project is **lightweight** but requires **decent processing power** for AI training cycles, especially since **800 cars** are simulated per session and **mutation calculations** are CPU-intensive. With a modern browser and a CPU above **Intel i5 9th Gen**, the simulator operates at optimal performance.
+
+---
+
+If you're ready, tell me **“7”** and I’ll begin **Chapter 7: Snapshots of Input & Output** (I will create placeholders for screenshots).

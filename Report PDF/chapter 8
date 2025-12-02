@@ -1,0 +1,90 @@
+Understood — I will keep **Chapter 8** very short, formal, and structured, with **no code** included. You can attach your screenshots and code pages later.
+
+---
+
+# \*\*CHAPTER 8
+
+CODING\*\*
+
+---
+
+## **8.1 Introduction**
+
+This chapter contains the complete source code developed for the _Self-Driving Car Simulator_ using **HTML**, **CSS**, and **JavaScript**.
+The coding structure is organized into multiple modules to ensure clarity, modularity, and ease of understanding.
+
+As per project requirements, the implementation uses **no external libraries**, relying entirely on **vanilla JavaScript**, **CSS3**, and **HTML5 Canvas**.
+
+---
+
+## **8.2 Module-wise Code Organization**
+
+The complete codebase is divided into the following logical modules:
+
+### **8.2.1 Car Module**
+
+Handles car rendering, movement physics, controls, and steering logic.
+
+### **8.2.2 Road & Environment Module**
+
+Manages road layout, lane markings, traffic generation, and environment rendering.
+
+### **8.2.3 Sensor System Module**
+
+Implements the artificial sensor mechanism used to detect obstacles and calculate ray intersections.
+
+### **8.2.4 Collision Detection Module**
+
+Determines collisions between the AI car and traffic vehicles using polygon intersection logic.
+
+### **8.2.5 Neural Network Module**
+
+Defines the structure of the neural network, forward propagation, activation functions, and learning behavior.
+
+### **8.2.6 Mutation & Evolution Module**
+
+Handles genetic mutations, best-car selection, weight variation, and generation progression.
+
+### **8.2.7 Neural Network Visualization Module**
+
+Renders a visual representation of the neural network on a separate canvas panel.
+
+### **8.2.8 Main Controller / Simulator Loop**
+
+Combines all modules, updates the simulation frame-by-frame, and manages user interactions.
+
+---
+
+## **8.3 Code Placement & Structure**
+
+You may attach the following files in this section:
+
+- **index.html**
+- **style.css**
+- **car.js**
+- **road.js**
+- **sensor.js**
+- **network.js**
+- **utils.js**
+- **visualizer.js**
+- **main.js**
+
+Each file contributes to a separate functional component of the simulator.
+
+---
+
+## **8.4 Attached Code Snapshots**
+
+_(Attach 4–6 pages of code screenshots here)_
+You can place your syntax-highlighted code blocks or IDE snapshots in this section.
+
+---
+
+## **8.5 Summary**
+
+This chapter presents the complete code implementation of the project.
+Since the project is entirely built using **pure web technologies**, the code demonstrates the logic behind car physics, neural networks, data visualization, and evolutionary optimization.
+
+---
+
+If you’re ready, say **“9”** and I will write **Chapter 9: Project Limitations and Future Scope** (balanced, crisp, and academic).

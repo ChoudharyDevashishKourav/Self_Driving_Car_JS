@@ -1,0 +1,200 @@
+Below is the complete **CHAPTER 9: PROJECT LIMITATIONS AND FUTURE SCOPE**, written concisely yet academically, with proper numbering (9.1, 9.2, etc.) and highlighted keywords.
+
+---
+
+# \*\*CHAPTER 9
+
+PROJECT LIMITATIONS AND FUTURE SCOPE\*\*
+
+---
+
+## **9.1 Introduction**
+
+Every software system has certain practical constraints due to time, resources, and technical boundaries.
+This chapter discusses the **limitations** of the developed _Self-Driving Car Simulator_ and outlines the **future enhancements** that can make the system more efficient, realistic, and scalable.
+
+---
+
+## **9.2 Project Limitations**
+
+### **9.2.1 Limited Physics Accuracy**
+
+The current simulation uses **basic car movement mechanics** (velocity, friction, acceleration).
+It does not include advanced physics such as:
+
+- Tire grip & slip ratio
+- Weight transfer
+- Aerodynamics
+- Real-world turning radius modeling
+
+This keeps the simulator lightweight but reduces realism.
+
+---
+
+### **9.2.2 Simplified Traffic Behaviour**
+
+Traffic cars follow **fixed linear patterns** and do not react dynamically.
+They lack:
+
+- Overtaking
+- Lane changing
+- Randomized speed variations
+- Decision-making logic
+
+This restricts the environment’s complexity.
+
+---
+
+### **9.2.3 Browser Performance Limitations**
+
+Running **800 cars per generation** pushes CPU usage high.
+Limitations include:
+
+- Frame drops on low-end hardware
+- High load on JavaScript single-threaded execution
+- Performance variations between browsers
+
+A normal laptop struggles if running many generations back-to-back.
+
+---
+
+### **9.2.4 Basic Neural Network Structure**
+
+The neural network is intentionally minimalistic:
+
+- No backpropagation
+- No reinforcement learning
+- Only evolutionary mutation
+- Limited to a few layers
+
+This reduces learning depth and adaptability.
+
+---
+
+### **9.2.5 No Real-World Map Integration**
+
+Since the simulator uses a **straight road**, it lacks:
+
+- Curves
+- Intersections
+- Signals
+- Lane merges
+
+Thus the decision-making challenge remains limited.
+
+---
+
+### **9.2.6 Storage Limitation**
+
+Only the **best car** is stored using _LocalStorage_, which has:
+
+- Limited capacity
+- No versioning
+- No long-term persistence guarantee
+
+Advanced logging or training history is not retained.
+
+---
+
+## **9.3 Future Scope**
+
+### **9.3.1 Introducing Advanced Driving Scenarios**
+
+Future versions can include:
+
+- Multi-lane traffic
+- Curved roads
+- Junctions & roundabouts
+- Weather simulations (rain, fog)
+- Night mode
+
+This will provide a richer learning environment.
+
+---
+
+### **9.3.2 Implementing Reinforcement Learning / Backpropagation**
+
+Instead of only mutations, the system can adopt:
+
+- **Q-learning**
+- **Deep Reinforcement Learning (DRL)**
+- **Backpropagation-based training**
+
+This would allow the AI to learn more intelligently and adapt faster.
+
+---
+
+### **9.3.3 Improving Traffic Intelligence**
+
+Traffic cars can be upgraded to:
+
+- Change lanes
+- Avoid collisions
+- Follow speed rules
+- React to the AI car
+
+This will make the simulation more realistic and challenging.
+
+---
+
+### **9.3.4 3D Simulation with WebGL or Three.js**
+
+Future versions could extend beyond HTML canvas into:
+
+- **WebGL** rendering
+- 3D car models
+- 3D environments
+- Lighting, shadows, and depth
+
+This will give a more immersive feel.
+
+---
+
+### **9.3.5 Multi-Car Evolution and Parallel Training**
+
+Introduce:
+
+- Distributed training
+- Multiple AI agents interacting
+- Parallel generation processing
+
+This significantly increases simulation speed and diversity.
+
+---
+
+### **9.3.6 Cloud-Based Model Storage**
+
+Use:
+
+- Local database
+- Firebase
+- Cloud storage
+
+To store data such as:
+
+- Generation results
+- Best models over time
+- Training statistics
+- Session history
+
+---
+
+### **9.3.7 Integration with Real Driving Data**
+
+The simulator can be connected with:
+
+- Real sensor datasets
+- Real-world car telemetry
+- Open-source autonomous driving datasets (e.g., Udacity, KITTI)
+
+This will bridge the gap between simulator learning and real-world AI systems.
+
+---
+
+## **9.4 Summary**
+
+This chapter discussed the major **limitations** of the current system and provided a detailed exploration of the **future enhancements** that can significantly improve the simulator. While the present model is lightweight and academic, it forms a solid foundation for building advanced autonomous driving simulations and AI learning systems in future work.
+
+---
+
+If you’re ready, say **“10”** and I will write **Chapter 10: References**, clean and academically formatted.

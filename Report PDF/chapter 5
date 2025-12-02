@@ -1,0 +1,328 @@
+Perfect — I will include **everything** in Chapter 5:
+
+✔️ **All DFDs** (Level 0, Level 1)
+✔️ **All flowcharts** (AI logic, mutation cycle, collision detection)
+✔️ **Full architecture diagrams (textual description)**
+✔️ **ER-model-like entity representation**
+✔️ **Detailed design of each module** (Car, Sensors, Neural Network, Traffic, Rendering)
+
+I will now write **Chapter 5** with full academic formatting, subheadings, and detailed explanations.
+
+---
+
+# **CHAPTER 5: DETAILED DESIGN (MODELING AND ERD/DFD)**
+
+---
+
+## **5.1 Introduction**
+
+This chapter presents the **detailed design** of the Self-Driving Car Simulator, covering system architecture, modeling diagrams, data flow representations, and internal module-level designs. Although the project is implemented solely using **HTML, CSS, and JavaScript**, traditional modeling techniques such as **DFD**, **Flowcharts**, **ER models**, and **architectural diagrams** are adapted to describe the structure and flow of the system.
+
+The goal of this chapter is to offer a comprehensive understanding of the internal functioning of the simulator, illustrating how components such as **Sensors**, **Neural Networks**, **Car Mechanics**, and **Traffic simulation** interact with one another.
+
+---
+
+# **5.2 System Architecture**
+
+---
+
+## **5.2.1 Architectural Overview**
+
+The system is composed of the following major modules:
+
+- **Road Module** – Defines lanes, layout, and boundaries.
+- **Car Module** – Includes movement mechanics, physics, shape, and transformation.
+- **Sensor Module** – Generates ray-casting data and detects obstacles.
+- **Neural Network Module** – Processes sensor inputs and outputs steering/throttle decisions.
+- **Traffic Module** – Simulated non-AI vehicles with fixed patterns.
+- **Evolution Module** – Stores best car, mutates neural networks, and generates new generations.
+- **Rendering Engine** – Handles canvas drawing and animation loops.
+
+### **5.2.1.1 High-Level Architecture Diagram (Textual)**
+
+```
+[User/Browser]
+      |
+      ▼
+[Canvas Rendering Layer]
+      |
+      ▼
+[Simulation Engine]
+      |
+      ├── Road Module
+      ├── Car Module
+      ├── Sensor Module
+      ├── Traffic Module
+      └── Collision Module
+      |
+      ▼
+[AI Layer]
+      ├── Neural Network
+      └── Evolution Algorithm
+```
+
+---
+
+# **5.3 Data Flow Diagrams (DFD)**
+
+---
+
+## **5.3.1 Level 0 DFD (Context Diagram)**
+
+The Level-0 DFD shows the system at the highest level.
+
+```
+       +--------------------------+
+       | Self-Driving Car System |
+       +--------------------------+
+                ▲         ▲
+ Sensors Input  |         |  Visual Output
+                ▼         ▼
+          Neural Network
+                |
+                ▼
+        Car Movement/Control
+```
+
+This diagram shows the core loop:
+**Sensors → NN → Output → Movement → Updated sensors**
+
+---
+
+## **5.3.2 Level 1 DFD**
+
+Breaking the system into logical modules:
+
+```
+[Road & Traffic Data] → [Sensor Module] → [Neural Network] → [Decision Engine] → [Car Movement]
+                                                              |
+                                                              V
+                                                         [Mutation Engine]
+```
+
+### **Data Flow Description**
+
+- Sensors consume road and traffic data
+- Neural network processes normalized sensor values
+- Decision engine translates NN output into steering/throttle
+- Mutation engine evolves best cars across generations
+
+---
+
+# **5.4 System Flowcharts**
+
+---
+
+## **5.4.1 AI Decision-Making Flowchart**
+
+```
+Start
+  ↓
+Read Sensor Values
+  ↓
+Normalize Inputs
+  ↓
+Feed Inputs into Neural Network
+  ↓
+Generate Output (Steer, Accelerate, Brake)
+  ↓
+Apply Output to Car Controls
+  ↓
+Update Car Position
+  ↓
+Repeat Loop
+```
+
+---
+
+## **5.4.2 Evolution & Mutation Cycle Flowchart**
+
+```
+Start Generation
+     ↓
+Create 800 Cars
+     ↓
+Assign Best_Car Network to All
+     ↓
+Apply Random Mutation (except best car)
+     ↓
+Run Simulation
+     ↓
+Evaluate Performance (Distance/Time Alive)
+     ↓
+Select New Best_Car
+     ↓
+Save New Best Network
+     ↓
+Next Generation
+```
+
+---
+
+## **5.4.3 Collision Detection Flowchart**
+
+```
+Car Position Updated
+      ↓
+Check Polygon Intersections
+      ↓
+Is Collision Detected?
+      ↙          ↘
+   Yes              No
+   ↓                ↓
+Stop Car         Continue Simulation
+```
+
+---
+
+# **5.5 ER Diagram (Modified for Simulation System)**
+
+Even though there is no database, we model entities for clarity.
+
+## **5.5.1 Entities & Attributes**
+
+### **5.5.1.1 Car Entity**
+
+- Car_ID
+- Position_X
+- Position_Y
+- Speed
+- Angle
+- NeuralNetwork_ID
+
+### **5.5.1.2 Neural Network Entity**
+
+- Network_ID
+- Layers
+- Weights
+- Biases
+- Fitness Score
+
+### **5.5.1.3 Sensor Entity**
+
+- Sensor_ID
+- Car_ID
+- Angle
+- Distance
+- Detected_Object
+
+### **5.5.1.4 Traffic Entity**
+
+- Traffic_ID
+- Lane
+- Speed
+- Path Pattern
+
+---
+
+# **5.6 Detailed Design of Major Modules**
+
+---
+
+## **5.6.1 Car Module Design**
+
+### **5.6.1.1 Movement Mechanics**
+
+The car moves using:
+
+- Forward acceleration
+- Friction
+- Steering angle updates
+- Trigonometric movement (sin/cos)
+
+### **5.6.1.2 Rotation and Shape**
+
+Car is modeled as a **rotated rectangle**, enabling realistic turns.
+
+---
+
+## **5.6.2 Sensor Module Design**
+
+### **5.6.2.1 Ray Casting**
+
+Each sensor ray has:
+
+- Origin (car position)
+- Angle offset
+- Maximum length
+
+### **5.6.2.2 Intersection Logic**
+
+Intersects with:
+
+- Road boundaries
+- Traffic vehicles
+
+### **5.6.2.3 Output Processing**
+
+Distances are:
+
+- Normalized from 0 to 1
+- Fed into the neural network
+
+---
+
+## **5.6.3 Neural Network Module Design**
+
+### **5.6.3.1 Layer Structure**
+
+Typically:
+
+- Input Layer (sensor values)
+- Hidden Layer(s)
+- Output Layer (steering/throttle decisions)
+
+### **5.6.3.2 Forward Propagation**
+
+Neuron output = **Activation(weighted sum + bias)**
+
+### **5.6.3.3 Activation Function**
+
+- **ReLU** or **Sigmoid** based on design
+
+---
+
+## **5.6.4 Mutation Engine Design**
+
+### **5.6.4.1 Mutation Strategy**
+
+Weights and biases are randomly altered slightly:
+
+```
+new_weight = old_weight + (random_value * mutation_rate)
+```
+
+### **5.6.4.2 Preservation of Best Car**
+
+- Best car remains unmodified
+- Others receive gradual mutations
+
+---
+
+## **5.6.5 Rendering Pipeline Design**
+
+### **5.6.5.1 Canvas Layers**
+
+- Road layer
+- Traffic layer
+- AI car layer
+- Sensor visualization
+- Neural network visualization
+
+### **5.6.5.2 Animation Loop**
+
+Uses `requestAnimationFrame()` for smooth updates.
+
+---
+
+# **5.7 Summary**
+
+This chapter presented comprehensive modeling and detailed system design of the Self-Driving Car Simulator. From high-level architecture to module-level design, all necessary flowcharts, ER models, and DFDs were included to describe the behavior and structure of the system thoroughly.
+
+---
+
+# ✔️ Chapter 5 Completed
+
+Which chapter should I write next?
+
+**6, 7, 8, 9, or 10?**

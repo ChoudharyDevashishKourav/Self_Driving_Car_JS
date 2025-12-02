@@ -1,0 +1,167 @@
+Below is **Chapter 3: MAJOR OBJECTIVE & SCOPE OF PROJECT**, written exactly in the required academic format (3.1, 3.1.1, etc.), including all the points you asked to highlight:
+
+- **Building a neural-network–based car without libraries**
+- **Constraints: limited time, only HTML/CSS/JS, no frameworks**
+- **Outcomes: AI car evolved after 8 sessions, learned core AI/ML concepts**
+
+Important terms are highlighted.
+
+---
+
+# **CHAPTER 3: MAJOR OBJECTIVE & SCOPE OF PROJECT**
+
+---
+
+## **3.1 Introduction**
+
+The primary purpose of this project is to design and develop a **Self-Driving Car Simulator** capable of demonstrating fundamental concepts of **Neural Networks**, **AI-based decision-making**, and **evolutionary learning** using only **HTML, CSS, and JavaScript**. The chapter outlines the major objectives behind the development and defines the scope under which the project was executed as part of the **B.Tech 5th Semester Minor Project**.
+
+---
+
+## **3.2 Major Objectives of the Project**
+
+### **3.2.1 To Build a Neural-Network Based Self-Driving Car Without External Libraries**
+
+A key objective was to develop an AI-driven simulation **from scratch**, using **no external libraries or frameworks**. This enhances understanding of the internal functioning of:
+
+- **Neural networks**
+- **Activation functions**
+- **Weight & bias propagation**
+- **Forward computation**
+- **Mutation-based optimization**
+
+The intention was to manually implement every component to gain a deeper and more transparent understanding of the mechanics behind self-driving algorithms.
+
+### **3.2.2 To Visualize Neural Network Learning and Evolution**
+
+Another important objective was to offer a **visual representation** of how neural networks gradually improve over generations. The simulator includes:
+
+- A **live neural network visualizer**
+- Real-time **sensor input representation**
+- Visual understanding of how mutations affect performance
+
+This allows users to observe how AI evolves from **completely random behavior** to a **competent driving model**.
+
+### **3.2.3 To Implement Artificial Sensors and Decision-Making Logic**
+
+The project aims to demonstrate how simulated sensors guide the vehicle. These sensors act like simplified versions of **LiDAR** or **distance detectors**, feeding real-time data to the neural network.
+
+### **3.2.4 To Demonstrate Evolutionary Optimization Through Multiple Sessions**
+
+The system was designed to simulate **800 cars per generation**, where each generation slightly mutates the best-performing neural network of the previous session.
+The objective was to evolve a model that:
+
+- Learns from previous mistakes
+- Maximizes travel distance
+- Avoids collisions consistently
+- Outperforms deterministic traffic cars
+
+After **8 sessions**, the model successfully **learned to avoid every obstacle and win the race**.
+
+---
+
+## **3.3 Constraints of the Project**
+
+### **3.3.1 Limited Development Time**
+
+As a **minor project**, the work was executed within a restricted academic timeline. This required careful planning and prioritization to ensure completion of all major features.
+
+### **3.3.2 No Frameworks or Machine Learning Libraries**
+
+A major constraint was the self-imposed requirement of using **only HTML, CSS, and JavaScript**.
+This means:
+
+- No TensorFlow.js
+- No p5.js
+- No pre-built physics engines
+- No ML frameworks
+
+All neural network computations, sensor models, and collision detection algorithms were implemented manually.
+
+### **3.3.3 Performance Limitations of Browser-Based Simulations**
+
+Since the simulation runs entirely in the browser:
+
+- Computational load increases with 800 cars per session
+- All rendering must be optimized
+- Memory usage must be controlled
+- Neural computation must remain efficient
+
+These constraints shaped the architectural decisions throughout development.
+
+---
+
+## **3.4 Scope of the Project**
+
+### **3.4.1 Educational and Demonstrative Scope**
+
+This project is designed primarily as an **educational tool** demonstrating concepts such as:
+
+- **Neural Network Learning**
+- **Mutation-based evolution**
+- **Collision detection and sensor modeling**
+- **Traffic simulation**
+
+Its scope fits well within the academic level of a B.Tech minor project.
+
+### **3.4.2 Functional Scope of the Simulator**
+
+The simulator includes the following core functionalities:
+
+- AI-driven car with **custom neural network**
+- **Sensor-based environment awareness**
+- **Road and lane structure**
+- Computer-controlled **traffic cars**
+- Evolution of networks across **multiple generations**
+- Visual debugging tools for observing network behavior
+
+### **3.4.3 Practical Scope and Real-World Relevance**
+
+Although the project is a simplified version of real-world autonomous driving systems, it still demonstrates essential principles used in industries such as:
+
+- Automotive engineering
+- Robotics
+- AI research
+- Simulation-based testing
+
+This gives the project both academic and practical relevance.
+
+---
+
+## **3.5 Expected Outcomes**
+
+### **3.5.1 Learning and Understanding of Core AI/ML Concepts**
+
+The project successfully enables understanding of:
+
+- **How neural networks process sensor inputs**
+- **How weights and biases influence decisions**
+- **How mutation improves performance over generations**
+- **How AI systems evolve through selective improvement**
+
+### **3.5.2 A Stable AI Car Capable of Winning the Simulation**
+
+By the end of **8 generations**, the neural network evolved a competent driving strategy capable of:
+
+- Avoiding all traffic
+- Staying in lane
+- Navigating varying scenarios
+- Consistently winning the race
+
+This demonstrates the successful achievement of project goals.
+
+---
+
+## **3.6 Summary**
+
+The project’s objectives revolve around building a fully functional **AI-based driving simulation** without relying on external libraries, understanding the foundations of **neural networks**, and observing real-time **evolutionary learning**. The constraints of using only web technologies shaped the project’s scope, making the final outcome both academically enriching and technically impressive.
+
+---
+
+# ✔️ Chapter 3 Completed
+
+Tell me which chapter to start next:
+
+**4, 5, 6, 7, 8, 9, or 10?**
+
+I will ask for your guidance before writing it.

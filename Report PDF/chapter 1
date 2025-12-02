@@ -1,0 +1,146 @@
+Below is **Chapter 1: PROBLEM DOMAIN DESCRIPTION**, written professionally, structured exactly in the required numbering format (1.1, 1.1.1, etc.), with important words highlighted.
+I have included your input: **personal interest in neural networks** and that **this is your minor project**.
+
+---
+
+# **CHAPTER 1: PROBLEM DOMAIN DESCRIPTION**
+
+---
+
+## **1.1 Introduction**
+
+The domain of **autonomous vehicles** has emerged as one of the most transformative technological areas of modern computing, integrating concepts of **Artificial Intelligence (AI)**, **Machine Learning**, **Neural Networks**, and **real-time simulation**. The project titled _“Self-Driving Car Simulator Using HTML, CSS and JavaScript”_ focuses on demonstrating the essential logic that drives autonomous decision-making systems. Although developed as a simulation, the project reflects many of the underlying principles used in actual self-driving car technologies.
+
+This project was conceptualized and implemented as a **minor project for the B.Tech 5th Semester**. A significant motivation behind this work stems from a **personal interest in neural networks**, optimization strategies, and the desire to understand how AI models evolve through iterative learning. The simulator provides an interactive and visual representation of how a neural network can progressively learn to navigate obstacles and improve performance.
+
+---
+
+## **1.2 Background of the Problem Domain**
+
+### **1.2.1 Evolution of Autonomous Driving Systems**
+
+Modern autonomous driving systems rely heavily on **machine perception**, **control theory**, and **learning algorithms**. Over the last decade, advancements in **sensor technology**, **deep learning**, and **simulation environments** have contributed significantly to the ability of AI systems to operate vehicles autonomously.
+
+Companies such as **Tesla**, **Waymo**, **NVIDIA**, and **BMW** have demonstrated real-world implementations of self-driving logic, typically using technologies such as **LiDAR**, **radar**, **camera fusion**, and **end-to-end neural networks**. However, before deploying on real hardware, rigorous simulation is required to evaluate the decision-making capabilities of these models in a controlled environment.
+
+### **1.2.2 Simulation as a Core Part of AI Development**
+
+Simulation offers a safe, cost-effective, and flexible environment to test AI behavior. It allows researchers and developers to:
+
+- Model real-world traffic conditions
+- Introduce controlled variations
+- Test different architectures and parameters
+- Observe neural network behavior visually
+
+The project replicates these advantages using **pure web technologies (HTML, CSS, JavaScript)** without relying on external libraries. This lightweight environment is sufficient to illustrate key concepts such as **path following**, **collision avoidance**, and **evolutionary neural optimization**.
+
+---
+
+## **1.3 Problem Statement**
+
+The central problem addressed by this project is to design and implement a **self-driving car simulation** capable of navigating a simple road environment populated by other vehicles. The AI-controlled car must learn to:
+
+- Detect nearby obstacles
+- Decide safe movement
+- Maintain direction
+- Avoid collisions
+- Travel the maximum distance possible
+
+The challenge lies in developing a model that **improves performance gradually**, starting from a randomly initialized **neural network**, and evolving over successive generations through **mutation** and **selection**.
+
+---
+
+## **1.4 Relevance of the Domain**
+
+### **1.4.1 Academic Relevance**
+
+This project aligns closely with concepts taught in:
+
+- **Artificial Intelligence**
+- **Machine Learning**
+- **Neural Networks**
+- **Computer Graphics**
+- **Web Development**
+
+It helps students bridge the gap between theory and application, making it highly relevant for a **B.Tech minor project**.
+
+### **1.4.2 Industry Relevance**
+
+Autonomous systems are widely used in:
+
+- Self-driving vehicles
+- Robotics
+- Drone navigation
+- Industrial automation
+- Smart transportation
+
+Understanding their working principles gives students an advantage in emerging technological fields.
+
+---
+
+## **1.5 Key Components of the Problem Domain**
+
+### **1.5.1 Car Driving Mechanics**
+
+The simulation includes basic vehicle movement rules such as forward motion, turning, and boundary restrictions. These mechanics mimic simplified versions of real car dynamics.
+
+### **1.5.2 Road Definition**
+
+The environment is defined as a **straight multi-lane road**, which allows the AI car to interact with traffic and lane boundaries. This simplification ensures clarity in observing neural behavior and reduces computational complexity.
+
+### **1.5.3 Artificial Sensor Modeling**
+
+The self-driving car uses **virtual sensors** that act similar to real-world distance sensors. These detect obstacles and boundaries and provide the neural network with input data.
+
+### **1.5.4 Collision Detection**
+
+Accurate collision detection enables the simulation to decide when a vehicle crashes, forcing the neural network to update its strategy for the next generation.
+
+### **1.5.5 Computer-Controlled Traffic Cars**
+
+Other cars on the road follow simple deterministic or predefined patterns. They introduce dynamic obstacles, making the environment more challenging for the AI.
+
+### **1.5.6 Neural Network-Based Decision System**
+
+At the core lies a **feed-forward neural network** responsible for decision-making. It processes sensor inputs and outputs steering/acceleration commands.
+
+### **1.5.7 Evolutionary Optimization**
+
+Using **genetic algorithm-inspired principles**, each session produces 800 cars with slightly mutated variations of the best-performing neural network from the previous session. Over multiple generations (8 sessions in this project), the network adapts to outperform obstacles and maximize survival.
+
+---
+
+## **1.6 Motivation**
+
+### **1.6.1 Personal Motivation**
+
+A major motivation behind this project is the developer’s **strong personal interest in neural networks** and their ability to learn from data. Implementing a self-driving car model provided hands-on experience in understanding:
+
+- How neural networks behave
+- How weights and biases influence decisions
+- How AI improves through iterations
+- How simulations help in visualizing abstract concepts
+
+This project allowed the developer to translate theoretical knowledge into a working, visual system.
+
+### **1.6.2 Educational Motivation**
+
+As a **minor project for B.Tech 5th semester**, this work offers the opportunity to integrate AI concepts with practical programming skills. The project also strengthens understanding of:
+
+- Front-end web technologies
+- Computational logic
+- Data flow within neural structures
+
+---
+
+## **1.7 Summary of the Problem Domain**
+
+The problem domain revolves around developing an **AI-driven car simulator** that combines **basic physics**, **neural networks**, and **evolutionary optimization**. Through continuous learning, the AI model evolves to successfully navigate a traffic-filled road without collisions. This domain is both academically rich and industrially relevant, making it suitable for technical exploration in engineering education.
+
+---
+
+# **Chapter 1 Completed ✔️**
+
+If this is satisfactory, I will proceed to **Chapter 2: LITERATURE SURVEY**.
+
+Before I begin Chapter 2, do you want to add **any specific points** (e.g., research papers you want mentioned, technologies you want referenced, history of autonomous cars, etc.)?
