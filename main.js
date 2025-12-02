@@ -97,6 +97,9 @@ const traffic = [
   new Car(road.getLaneCenter(1), -500, 30, 50, "DUMMY", 2, getRandomColor()),
   new Car(road.getLaneCenter(1), -700, 30, 50, "DUMMY", 2, getRandomColor()),
   new Car(road.getLaneCenter(2), -820, 30, 50, "DUMMY", 2, getRandomColor()),
+  // new Car(road.getLaneCenter(1), -920, 30, 50, "DUMMY", 2, getRandomColor()),
+  // new Car(road.getLaneCenter(2), -1020, 30, 50, "DUMMY", 2, getRandomColor()),
+  // new Car(road.getLaneCenter(0), -1320, 30, 50, "DUMMY", 2, getRandomColor()),
 ];
 
 animate();
