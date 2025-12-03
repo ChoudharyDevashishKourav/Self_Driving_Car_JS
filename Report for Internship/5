@@ -1,0 +1,110 @@
+Here’s **Chapter 5: Snapshots of Input and Output** in your **numbered, detailed format**, with emphasis on **important concepts** and context for each figure:
+
+---
+
+# **5. Snapshots of Input and Output**
+
+## **5.1 Introduction**
+
+The **practical component** of the internship involved performing **hands-on exercises, network simulations, and cybersecurity tasks** using tools like **Cisco Packet Tracer** and **web-based labs**.
+
+This chapter presents **snapshots of inputs and outputs** from the **project and lab activities**, demonstrating the **learning process, configurations applied, and results obtained**. These snapshots serve as **evidence of practical experience** gained during the internship.
+
+---
+
+## **5.2 Cisco NetAcad Dashboard**
+
+**Input:** Logging into the **Cisco Networking Academy platform** to access modules and lab activities.
+**Output:** The dashboard displayed **enrolled courses, progress tracking, and upcoming assessments**.
+
+**Figure 5.1:** Cisco NetAcad Dashboard Showing Enrolled Modules
+*Highlights:* Easy navigation through **learning modules**, **quizzes**, and **interactive labs**.
+
+---
+
+## **5.3 Network Simulation in Cisco Packet Tracer**
+
+### **5.3.1 Network Topology Design**
+
+**Input:** Creating a **network topology** with **routers, switches, and end devices** for lab exercises.
+**Output:** A **visual representation** of the network showing **connectivity, IP assignments, and device configurations**.
+
+**Figure 5.2:** Sample Network Topology in Packet Tracer
+*Highlights:* Correct **IP addressing**, **router and switch configurations**, and **connectivity verification** using **ping tests**.
+
+---
+
+### **5.3.2 VLAN and ACL Configuration**
+
+**Input:** Implementing **VLANs** and **Access Control Lists (ACLs)** to secure network segments.
+**Output:**
+
+* Segregated network into **different VLANs**
+* Restricted **unauthorized access** using **ACL rules**
+* Verified **communication between authorized devices**
+
+**Figure 5.3:** VLAN and ACL Implementation in Packet Tracer
+*Highlights:* Enhanced understanding of **network segmentation** and **access control** as per **industry best practices**.
+
+---
+
+### **5.3.3 Firewall and Security Rules**
+
+**Input:** Configuring **basic firewall rules** to protect internal networks from simulated threats.
+**Output:** Blocked **unauthorized traffic**, allowed **secure connections**, and monitored **security logs**.
+
+**Figure 5.4:** Firewall Configuration and Security Monitoring
+*Highlights:* Demonstrated **practical application of network security principles** and **threat mitigation techniques**.
+
+---
+
+## **5.4 Encryption and Data Protection Labs**
+
+### **5.4.1 Encryption/Decryption Exercises**
+
+**Input:** Encrypting **sensitive data** using **symmetric and asymmetric algorithms**.
+**Output:** Successful encryption and decryption of **sample data**, with **hash verification**.
+
+**Figure 5.5:** Encryption and Decryption Lab Snapshot
+*Highlights:* Understanding **cryptography fundamentals**, **data confidentiality**, and **secure communication protocols**.
+
+---
+
+### **5.4.2 Password and Access Control Simulation**
+
+**Input:** Implementing **user authentication and password policies** in simulated systems.
+**Output:** Verified **access control**, restricted **unauthorized login attempts**, and applied **secure authentication methods**.
+
+**Figure 5.6:** User Authentication and Access Control Simulation
+*Highlights:* Practical knowledge of **user access management** and **security best practices**.
+
+---
+
+## **5.5 Incident Response Simulation**
+
+**Input:** Responding to a **simulated security breach** in the network.
+**Output:**
+
+* Identified **affected devices and vulnerabilities**
+* Applied **containment and recovery measures**
+* Documented the **incident response process**
+
+**Figure 5.7:** Incident Response Workflow Simulation
+*Highlights:* Developed **analytical and problem-solving skills** for **real-world cybersecurity incidents**.
+
+---
+
+## **5.6 Significance of Snapshots**
+
+* Provides **visual evidence** of **practical learning** during the internship.
+* Demonstrates the ability to **configure, monitor, and secure networks** effectively.
+* Highlights the **application of theoretical knowledge** in **simulated real-world scenarios**.
+* Supports the **documentation of outcomes** for reporting and assessment purposes.
+
+---
+
+This chapter ensures your report **visually represents all key practical activities**, making it easier for readers to **understand your hands-on experience**.
+
+Next, we can proceed to **Chapter 6: Future Scope**, where we discuss **potential improvements, industry relevance, and future applications** of your internship learnings.
+
+Do you want me to continue with Chapter 6?
